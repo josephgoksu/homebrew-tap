@@ -5,23 +5,23 @@
 class Taskwing < Formula
   desc "Open source harness for parallel coding agents in sandboxes"
   homepage "https://taskwing.app"
-  version "2.0.0-alpha.9"
+  version "2.0.0-alpha.10"
   license "AGPL-3.0-only"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.9/taskwing_2.0.0-alpha.9_darwin_amd64.tar.gz"
-      sha256 "38a2313eccd39c876c20fe9019d086735c23c84cb381682db226fa82ccff18f1"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.10/taskwing_2.0.0-alpha.10_darwin_amd64.tar.gz"
+      sha256 "ef08dc6863c67e9f37a4996aa51b9c8063dd49c4a11f3116cbdbe025669a5c3b"
 
       define_method(:install) do
         bin.install "taskwing"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.9/taskwing_2.0.0-alpha.9_darwin_arm64.tar.gz"
-      sha256 "8e4a9ce92c5c0eae2f8b73524ffa53d37049d17bf3eaf3f92c3a46407b299411"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.10/taskwing_2.0.0-alpha.10_darwin_arm64.tar.gz"
+      sha256 "bfb7054cb0d426d06c7ac911d93467fd3bf9e2e13bd222bb61247a9a39fe7512"
 
       define_method(:install) do
         bin.install "taskwing"
@@ -31,15 +31,15 @@ class Taskwing < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.9/taskwing_2.0.0-alpha.9_linux_amd64.tar.gz"
-      sha256 "75ff69cf0eec752705f95be0c5d70bd7bb397e2df45eed7e4bb6200d6eb8101e"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.10/taskwing_2.0.0-alpha.10_linux_amd64.tar.gz"
+      sha256 "19a7b2522fe48dcfb68ef87a004daf690058821063a8b2efeeee14a13637ab9b"
       define_method(:install) do
         bin.install "taskwing"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.9/taskwing_2.0.0-alpha.9_linux_arm64.tar.gz"
-      sha256 "55a9fc012f75e605ba564d5080bdee17eb7354e023b4c578d5b52b745dc1b5cf"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.10/taskwing_2.0.0-alpha.10_linux_arm64.tar.gz"
+      sha256 "ff0b0d9c354e73c5cdf65e80a99f0e3c5918c1eadbb55244ab11c9d6eacb89f0"
       define_method(:install) do
         bin.install "taskwing"
       end
@@ -47,7 +47,7 @@ class Taskwing < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       TaskWing 2 replaces the v1 knowledge layer; the v1 commands are gone.
       v1 stays at https://github.com/josephgoksu/TaskWing/releases/tag/v1.23.2
       If you previously ran `go install`, remove ~/go/bin/taskwing and run `hash -r` so Homebrew's binary is not shadowed.
