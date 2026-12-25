@@ -5,23 +5,23 @@
 class Taskwing < Formula
   desc "Open source harness for parallel coding agents in sandboxes"
   homepage "https://taskwing.app"
-  version "2.0.0-alpha.11"
+  version "2.0.0-alpha.12"
   license "AGPL-3.0-only"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.11/taskwing_2.0.0-alpha.11_darwin_amd64.tar.gz"
-      sha256 "aa81309839a4ef5a37c7397642819e5187b0ec08a3e5e94c5870f17f99cd075d"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.12/taskwing_2.0.0-alpha.12_darwin_amd64.tar.gz"
+      sha256 "ea83886d7ddfc29dede3010fa428fa2454d4b4057006ed2b99b7cb4e6995223f"
 
       define_method(:install) do
         bin.install "taskwing"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.11/taskwing_2.0.0-alpha.11_darwin_arm64.tar.gz"
-      sha256 "42d4cf624ec8f46fdb6834327e0dd3b0bcfe1f725399c8da6b5b382ddf768be2"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.12/taskwing_2.0.0-alpha.12_darwin_arm64.tar.gz"
+      sha256 "7eaf176ff961d92477637010ba9699712dbe5711562029fd707bed690bb14f4c"
 
       define_method(:install) do
         bin.install "taskwing"
@@ -31,15 +31,15 @@ class Taskwing < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.11/taskwing_2.0.0-alpha.11_linux_amd64.tar.gz"
-      sha256 "219da3ee2b82ba5ebf2f2d25e2d62a5c1fbe4e19ce3fbdb24f9ad2c83313bd35"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.12/taskwing_2.0.0-alpha.12_linux_amd64.tar.gz"
+      sha256 "d1550b6449efed1298668c427ee226a8e8fd71de6a52a4d6347c626e5049ca23"
       define_method(:install) do
         bin.install "taskwing"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.11/taskwing_2.0.0-alpha.11_linux_arm64.tar.gz"
-      sha256 "fc569d34f40b724560ee6d52117c1fff789bd3c5b03c917a82b891686a7cf6ed"
+      url "https://github.com/josephgoksu/TaskWing/releases/download/v2.0.0-alpha.12/taskwing_2.0.0-alpha.12_linux_arm64.tar.gz"
+      sha256 "68a4cdba448f66c621ad2c3291e5927fa7d01354824af7df627362ac68489ffc"
       define_method(:install) do
         bin.install "taskwing"
       end
